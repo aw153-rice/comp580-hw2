@@ -1,0 +1,12 @@
+{
+  "dataset": "tickets",
+  "threshold": 0.55,
+  "tasks": 70,
+  "reuses": 13,
+  "tp": 13,
+  "fp": 0,
+  "fn": 15,
+  "hn_reused": 0,
+  "precision": 1.0,
+  "recall": 0.4642857142857143
+}

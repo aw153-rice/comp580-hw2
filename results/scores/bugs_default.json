@@ -1,0 +1,12 @@
+{
+  "dataset": "bugs",
+  "threshold": 0.65,
+  "tasks": 60,
+  "reuses": 13,
+  "tp": 13,
+  "fp": 0,
+  "fn": 11,
+  "hn_reused": 0,
+  "precision": 1.0,
+  "recall": 0.5416666666666666
+}

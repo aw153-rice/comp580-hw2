@@ -1,0 +1,12 @@
+{
+  "dataset": "hosts",
+  "threshold": 0.4,
+  "tasks": 40,
+  "reuses": 10,
+  "tp": 10,
+  "fp": 0,
+  "fn": 6,
+  "hn_reused": 0,
+  "precision": 1.0,
+  "recall": 0.625
+}

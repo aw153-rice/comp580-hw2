@@ -1,0 +1,12 @@
+{
+  "dataset": "docs",
+  "threshold": 0.9,
+  "tasks": 60,
+  "reuses": 9,
+  "tp": 9,
+  "fp": 0,
+  "fn": 15,
+  "hn_reused": 0,
+  "precision": 1.0,
+  "recall": 0.375
+}

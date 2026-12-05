@@ -1,0 +1,362 @@
+{
+  "baseline": {
+    "bugs": {
+      "n": 60,
+      "accuracy": 0.9166666666666666,
+      "input_tokens": 14645311,
+      "tool_calls": 777,
+      "model_requests": 837,
+      "wall_seconds": 712.2336779020017,
+      "lookup_seconds": 0.0,
+      "content_seconds": 0.0,
+      "reuses": 0
+    },
+    "citations": {
+      "n": 70,
+      "accuracy": 0.8571428571428571,
+      "input_tokens": 14237861,
+      "tool_calls": 998,
+      "model_requests": 1063,
+      "wall_seconds": 996.1082925649989,
+      "lookup_seconds": 0.0,
+      "content_seconds": 0.0,
+      "reuses": 0
+    },
+    "configs": {
+      "n": 40,
+      "accuracy": 1.0,
+      "input_tokens": 2492744,
+      "tool_calls": 399,
+      "model_requests": 431,
+      "wall_seconds": 357.39069632200335,
+      "lookup_seconds": 0.0,
+      "content_seconds": 0.0,
+      "reuses": 0
+    },
+    "docs": {
+      "n": 60,
+      "accuracy": 0.9333333333333333,
+      "input_tokens": 5853825,
+      "tool_calls": 658,
+      "model_requests": 718,
+      "wall_seconds": 589.8174479700006,
+      "lookup_seconds": 0.0,
+      "content_seconds": 0.0,
+      "reuses": 0
+    },
+    "hosts": {
+      "n": 40,
+      "accuracy": 1.0,
+      "input_tokens": 2255958,
+      "tool_calls": 362,
+      "model_requests": 396,
+      "wall_seconds": 314.39970437900047,
+      "lookup_seconds": 0.0,
+      "content_seconds": 0.0,
+      "reuses": 0
+    },
+    "logs": {
+      "n": 40,
+      "accuracy": 1.0,
+      "input_tokens": 2264879,
+      "tool_calls": 384,
+      "model_requests": 419,
+      "wall_seconds": 328.38725162399714,
+      "lookup_seconds": 0.0,
+      "content_seconds": 0.0,
+      "reuses": 0
+    },
+    "revisions": {
+      "n": 40,
+      "accuracy": 1.0,
+      "input_tokens": 4437341,
+      "tool_calls": 527,
+      "model_requests": 553,
+      "wall_seconds": 457.88138285399873,
+      "lookup_seconds": 0.0,
+      "content_seconds": 0.0,
+      "reuses": 0
+    },
+    "tickets": {
+      "n": 70,
+      "accuracy": 0.9142857142857143,
+      "input_tokens": 5301250,
+      "tool_calls": 691,
+      "model_requests": 761,
+      "wall_seconds": 601.0573183930001,
+      "lookup_seconds": 0.0,
+      "content_seconds": 0.0,
+      "reuses": 0
+    }
+  },
+  "task": {
+    "bugs": {
+      "n": 60,
+      "accuracy": 0.8166666666666667,
+      "input_tokens": 20236739,
+      "tool_calls": 761,
+      "model_requests": 807,
+      "wall_seconds": 727.2740595139985,
+      "lookup_seconds": 0.3589750500041191,
+      "content_seconds": 0.0,
+      "reuses": 14
+    },
+    "citations": {
+      "n": 70,
+      "accuracy": 0.8142857142857143,
+      "input_tokens": 12254914,
+      "tool_calls": 759,
+      "model_requests": 806,
+      "wall_seconds": 764.1737115730057,
+      "lookup_seconds": 0.14245826600472355,
+      "content_seconds": 0.0,
+      "reuses": 20
+    },
+    "configs": {
+      "n": 40,
+      "accuracy": 1.0,
+      "input_tokens": 1564921,
+      "tool_calls": 292,
+      "model_requests": 317,
+      "wall_seconds": 270.5102890899998,
+      "lookup_seconds": 0.10327790999872377,
+      "content_seconds": 0.0,
+      "reuses": 12
+    },
+    "docs": {
+      "n": 60,
+      "accuracy": 0.9333333333333333,
+      "input_tokens": 3429715,
+      "tool_calls": 540,
+      "model_requests": 583,
+      "wall_seconds": 525.3212512799983,
+      "lookup_seconds": 0.3392545400001836,
+      "content_seconds": 0.0,
+      "reuses": 17
+    },
+    "hosts": {
+      "n": 40,
+      "accuracy": 1.0,
+      "input_tokens": 1305399,
+      "tool_calls": 263,
+      "model_requests": 279,
+      "wall_seconds": 225.94913517700024,
+      "lookup_seconds": 0.09385565799129836,
+      "content_seconds": 0.0,
+      "reuses": 12
+    },
+    "logs": {
+      "n": 40,
+      "accuracy": 1.0,
+      "input_tokens": 1533273,
+      "tool_calls": 273,
+      "model_requests": 299,
+      "wall_seconds": 238.93014708399278,
+      "lookup_seconds": 0.110592485010784,
+      "content_seconds": 0.0,
+      "reuses": 12
+    },
+    "revisions": {
+      "n": 40,
+      "accuracy": 0.95,
+      "input_tokens": 3082539,
+      "tool_calls": 373,
+      "model_requests": 398,
+      "wall_seconds": 358.430578609994,
+      "lookup_seconds": 0.1051283569959196,
+      "content_seconds": 0.0,
+      "reuses": 13
+    },
+    "tickets": {
+      "n": 70,
+      "accuracy": 0.9428571428571428,
+      "input_tokens": 3517866,
+      "tool_calls": 487,
+      "model_requests": 534,
+      "wall_seconds": 450.2065512330055,
+      "lookup_seconds": 0.2703354759996728,
+      "content_seconds": 0.0,
+      "reuses": 21
+    }
+  },
+  "content": {
+    "bugs": {
+      "n": 60,
+      "accuracy": 0.8333333333333334,
+      "input_tokens": 22406168,
+      "tool_calls": 913,
+      "model_requests": 971,
+      "wall_seconds": 864.57701744099,
+      "lookup_seconds": 0.0,
+      "content_seconds": 3.6912119930220797,
+      "reuses": 0
+    },
+    "citations": {
+      "n": 70,
+      "accuracy": 0.8571428571428571,
+      "input_tokens": 21128353,
+      "tool_calls": 1169,
+      "model_requests": 1233,
+      "wall_seconds": 1153.4012806509982,
+      "lookup_seconds": 0.0,
+      "content_seconds": 3.3688127400055237,
+      "reuses": 0
+    },
+    "configs": {
+      "n": 40,
+      "accuracy": 0.975,
+      "input_tokens": 2436638,
+      "tool_calls": 433,
+      "model_requests": 456,
+      "wall_seconds": 435.18981438599985,
+      "lookup_seconds": 0.0,
+      "content_seconds": 1.4405763930044486,
+      "reuses": 0
+    },
+    "docs": {
+      "n": 60,
+      "accuracy": 0.9166666666666666,
+      "input_tokens": 7282391,
+      "tool_calls": 753,
+      "model_requests": 808,
+      "wall_seconds": 746.3629844260031,
+      "lookup_seconds": 0.0,
+      "content_seconds": 2.735337948990491,
+      "reuses": 0
+    },
+    "hosts": {
+      "n": 40,
+      "accuracy": 1.0,
+      "input_tokens": 2290113,
+      "tool_calls": 364,
+      "model_requests": 389,
+      "wall_seconds": 320.5848916940031,
+      "lookup_seconds": 0.0,
+      "content_seconds": 1.342220879994784,
+      "reuses": 0
+    },
+    "logs": {
+      "n": 40,
+      "accuracy": 1.0,
+      "input_tokens": 2565536,
+      "tool_calls": 400,
+      "model_requests": 428,
+      "wall_seconds": 347.8238150279976,
+      "lookup_seconds": 0.0,
+      "content_seconds": 0.9274379210055486,
+      "reuses": 0
+    },
+    "revisions": {
+      "n": 40,
+      "accuracy": 0.95,
+      "input_tokens": 3825703,
+      "tool_calls": 531,
+      "model_requests": 558,
+      "wall_seconds": 513.9585456040004,
+      "lookup_seconds": 0.0,
+      "content_seconds": 2.1091943489991536,
+      "reuses": 0
+    },
+    "tickets": {
+      "n": 70,
+      "accuracy": 0.9,
+      "input_tokens": 4551135,
+      "tool_calls": 655,
+      "model_requests": 725,
+      "wall_seconds": 607.2837063560019,
+      "lookup_seconds": 0.0,
+      "content_seconds": 2.3466782580017025,
+      "reuses": 0
+    }
+  },
+  "both": {
+    "bugs": {
+      "n": 60,
+      "accuracy": 0.9,
+      "input_tokens": 20858995,
+      "tool_calls": 764,
+      "model_requests": 809,
+      "wall_seconds": 719.9844597849897,
+      "lookup_seconds": 0.37780455100255494,
+      "content_seconds": 2.87552201501785,
+      "reuses": 15
+    },
+    "citations": {
+      "n": 70,
+      "accuracy": 0.9,
+      "input_tokens": 11200917,
+      "tool_calls": 820,
+      "model_requests": 868,
+      "wall_seconds": 877.5186801879972,
+      "lookup_seconds": 0.14416897800401784,
+      "content_seconds": 2.0053107760104467,
+      "reuses": 20
+    },
+    "configs": {
+      "n": 40,
+      "accuracy": 0.975,
+      "input_tokens": 1865737,
+      "tool_calls": 318,
+      "model_requests": 343,
+      "wall_seconds": 299.0743891099992,
+      "lookup_seconds": 0.10226216600494809,
+      "content_seconds": 1.1130104009826027,
+      "reuses": 12
+    },
+    "docs": {
+      "n": 60,
+      "accuracy": 0.95,
+      "input_tokens": 5181986,
+      "tool_calls": 544,
+      "model_requests": 586,
+      "wall_seconds": 491.5129831179984,
+      "lookup_seconds": 0.34048321400405257,
+      "content_seconds": 1.6028338309970422,
+      "reuses": 18
+    },
+    "hosts": {
+      "n": 40,
+      "accuracy": 1.0,
+      "input_tokens": 1075306,
+      "tool_calls": 237,
+      "model_requests": 258,
+      "wall_seconds": 213.1507773249923,
+      "lookup_seconds": 0.09649624300072901,
+      "content_seconds": 0.8228676230082783,
+      "reuses": 12
+    },
+    "logs": {
+      "n": 40,
+      "accuracy": 1.0,
+      "input_tokens": 1625043,
+      "tool_calls": 292,
+      "model_requests": 315,
+      "wall_seconds": 254.80538068700116,
+      "lookup_seconds": 0.1082294110001385,
+      "content_seconds": 0.5472915639838902,
+      "reuses": 12
+    },
+    "revisions": {
+      "n": 40,
+      "accuracy": 0.8,
+      "input_tokens": 2851765,
+      "tool_calls": 423,
+      "model_requests": 446,
+      "wall_seconds": 368.5711282010034,
+      "lookup_seconds": 0.10126792199662304,
+      "content_seconds": 1.548677734015655,
+      "reuses": 12
+    },
+    "tickets": {
+      "n": 70,
+      "accuracy": 0.9,
+      "input_tokens": 5226929,
+      "tool_calls": 546,
+      "model_requests": 596,
+      "wall_seconds": 497.69251576800343,
+      "lookup_seconds": 0.2662550039985945,
+      "content_seconds": 1.8446971509929426,
+      "reuses": 20
+    }
+  }
+}

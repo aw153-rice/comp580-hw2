@@ -1,0 +1,68 @@
+{
+  "hosts": {
+    "files": 175,
+    "folds": 151,
+    "whole_folds": 151,
+    "chunk_folds": 0,
+    "chained_folds": 0,
+    "orig_chars": 439877,
+    "out_chars": 281691,
+    "char_reduction": 0.3596,
+    "content_seconds": 0.9838
+  },
+  "configs": {
+    "files": 212,
+    "folds": 164,
+    "whole_folds": 161,
+    "chunk_folds": 3,
+    "chained_folds": 0,
+    "orig_chars": 459692,
+    "out_chars": 248878,
+    "char_reduction": 0.4586,
+    "content_seconds": 1.0861
+  },
+  "code": {
+    "files": 283,
+    "folds": 139,
+    "whole_folds": 139,
+    "chunk_folds": 0,
+    "chained_folds": 0,
+    "orig_chars": 759713,
+    "out_chars": 310166,
+    "char_reduction": 0.5917,
+    "content_seconds": 1.6622
+  },
+  "threads": {
+    "files": 710,
+    "folds": 357,
+    "whole_folds": 0,
+    "chunk_folds": 357,
+    "chained_folds": 0,
+    "orig_chars": 681171,
+    "out_chars": 569406,
+    "char_reduction": 0.1641,
+    "content_seconds": 3.5265
+  },
+  "revisions": {
+    "files": 198,
+    "folds": 153,
+    "whole_folds": 151,
+    "chunk_folds": 2,
+    "chained_folds": 0,
+    "orig_chars": 434247,
+    "out_chars": 242537,
+    "char_reduction": 0.4415,
+    "content_seconds": 1.2092
+  },
+  "logs": {
+    "files": 181,
+    "folds": 0,
+    "whole_folds": 0,
+    "chunk_folds": 0,
+    "chained_folds": 0,
+    "orig_chars": 1375218,
+    "out_chars": 1375218,
+    "char_reduction": 0.0,
+    "content_seconds": 0.4815
+  }
+}

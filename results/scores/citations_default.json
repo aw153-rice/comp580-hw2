@@ -1,0 +1,12 @@
+{
+  "dataset": "citations",
+  "threshold": 0.4,
+  "tasks": 70,
+  "reuses": 18,
+  "tp": 18,
+  "fp": 0,
+  "fn": 10,
+  "hn_reused": 0,
+  "precision": 1.0,
+  "recall": 0.6428571428571429
+}

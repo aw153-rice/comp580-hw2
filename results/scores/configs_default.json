@@ -1,0 +1,12 @@
+{
+  "dataset": "configs",
+  "threshold": 0.4,
+  "tasks": 40,
+  "reuses": 9,
+  "tp": 9,
+  "fp": 0,
+  "fn": 7,
+  "hn_reused": 0,
+  "precision": 1.0,
+  "recall": 0.5625
+}
